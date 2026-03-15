@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python cache artifacts
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints and local notebook artifacts
+.ipynb_checkpoints/
+
+# macOS metadata
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Generated analysis exports/images
+output.png
+product_metrics_*.csv
